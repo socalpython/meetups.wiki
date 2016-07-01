@@ -11,7 +11,7 @@ Please list any information under the appropriate headers below
 
 ## Potential Topics/Speakers
 
-[Speakers guide] 
+[[Speakers guide]]
 
 * Astronomy, python and big data (UY)
 * Big data (EA)
