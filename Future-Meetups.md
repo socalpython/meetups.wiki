@@ -4,9 +4,8 @@ Please list any information under the appropriate headers below
 
 ## Planned venues
 
-* June: Santa Monica, CA (confirmed). Topics: py.test
-
-* July: Playa Vista, CA (tentative)
+* July: Venice, CA
+* August: Playa Vista, CA (tentative)
 
 
 ## Potential Topics/Speakers
