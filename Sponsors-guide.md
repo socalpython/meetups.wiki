@@ -5,9 +5,9 @@ Here are the things we look for in a venue sponsor:
 1. Meeting time/date: we generally meet on the last Tuesday of the month, from 7pm-9pm.  We are happy to be flexible as needed, though! 
 1. Adequate room capacity:  Our attendance varies month to month, depending on the location, anywhere from 30 to 100 people.
 1. Meeting space should have a projector/screen + appropriate AV equipment for presenters to deliver their talks.
-1. Preferably, the venue sponsor will also provide food/drink at the meetup, though if this is not possible we can work with you to find a separate food sponsor.
+1. Preferably, the venue sponsor will also provide food/drink at the meetup, though if this is not possible we can work with you to find a separate food sponsor. If you do cater, we ask that you talk to you about food options so we can make suggestions as some food are not appropriate for everyone.
 1. Decent parking situation. Will parking validation be provided, or is there ample street/metered parking nearby?  Are you near any Metro stops?
-1. Please mention any special accommodations, such as whether the attendees need to submit their real names, sign an NDA, etc.
+1. Please mention any special accommodations, such as whether the attendees need to submit their real names, security sign ins and etc. Note: We currently do not do venues that ask to the members sign an NDA.
 
 
 Here is what sponsors get in return for hosting a meetup:
