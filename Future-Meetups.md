@@ -4,9 +4,9 @@ Please list any information under the appropriate headers below
 
 ## Planned venues
 
-* October: Venice, CA
+* October 2016: Venice, CA
 * November, December: break!!
-* January: Venice, CA 
+* January 2016: Venice, CA 
 
 ## Potential Topics/Speakers
 
