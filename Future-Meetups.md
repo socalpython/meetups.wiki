@@ -4,18 +4,20 @@ Please list any information under the appropriate headers below
 
 ## Planned venues
 
-* July: Venice, CA
-* August: Playa Vista, CA (tentative)
-
+* October: Venice, CA
+* November, December: break!!
+* January: Venice, CA 
 
 ## Potential Topics/Speakers
 
 [[Speakers guide]]
 
-* Astronomy, python and big data (UY)
-* Big data (EA)
-* Python3 and Deployment (AK)
+* Docker
+* Data science
+* Machine learning
+* Python3 and Deployment
 * Wheels
+* Python with serverless architectures
  
 ## Sponsors
 
