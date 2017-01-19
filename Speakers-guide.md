@@ -1,5 +1,7 @@
 # Guidelines for SoCal Python presenters
 
+**Note** If you are interested in presenting at a future meetup, [please fill out this form](https://docs.google.com/forms/d/1O6dOPnp_Jc9BXphZiLBE2Xaq3rfOGrIQFLEhibCtAB8/edit)
+
 * Thank you for sharing your knowledge with the Python community!
 * Please speak within the allocated time frame which should not be over 30 minutes. Timing while practicing beforehand is strongly recommended.
 * You may request Q&A time afterward, but this is optional
