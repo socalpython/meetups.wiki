@@ -4,13 +4,15 @@ Please list any information under the appropriate headers below
 
 ## Planned venues
 
-* October 2016: Venice, CA
-* November, December: break!!
-* January 2016: Venice, CA 
+* January 2016: Marina del Rey, CA 
 
 ## Potential Topics/Speakers
 
-[[Speakers guide]]
+**Note**: If you are interested in presenting at a SoCal Python meetup, [please fill out this form](https://docs.google.com/forms/d/1O6dOPnp_Jc9BXphZiLBE2Xaq3rfOGrIQFLEhibCtAB8/edit) with as much information as possible, and one of the organizers will get back to you! 
+
+**Note**: If you are speaking at an upcoming meetup, please read this [[speakers guide]]! 
+
+#### Sample topics
 
 * Docker
 * Data science
