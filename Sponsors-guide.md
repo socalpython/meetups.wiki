@@ -14,7 +14,7 @@ Here is what sponsors get in return for hosting a meetup:
 
 1. Time during the meetup to briefly pitch the company, make hiring announcements
 1. Prominent name/logo placement on the Meetup page
-1. Priority for speakers who work for the sponsor who want to give presentations at the meetup
+1. Priority for speakers who work for the sponsor who want to give presentations at the meetup, if the presenter has not been choosen before the sponsor approaches us.
 1. Warmest, fuzziest feelings for contributing to the local Python community!
 
 To get started, please contact the organizers via [Meetup](http://meetup.com/socalpython)
