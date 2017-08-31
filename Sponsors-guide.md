@@ -21,6 +21,7 @@ First off: Thank you for supporting the local Python community!
 ## Here is what sponsors get in return for hosting a meetup:
 
 1. Time during the meetup to briefly pitch the company, make hiring announcements
+- One sponsor recently hired _two_ people from hosting a single meetup! Another sponsor spoke with six excited candidates.
 1. Prominent name/logo placement on the Meetup page
 1. Priority for speakers who work for the sponsor who want to give presentations at the meetup, if the presenter has not been chosen before the sponsor approaches us.
 1. Warmest, fuzziest feelings for contributing to the local Python community!
