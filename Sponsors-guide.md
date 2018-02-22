@@ -5,7 +5,7 @@ First off: Thank you for supporting the local Python community!
 ## What we look for in a venue sponsor: 
 
 1. Meeting time/date: we generally meet on the last Tuesday of the month, from 7pm-9pm.  We are happy to be flexible as needed, though! 
-1. Adequate room capacity:  Our attendance varies month to month, depending on the location, anywhere from 30 to 100 people.
+1. Adequate room capacity:  Our attendance varies month to month, depending on the location, anywhere from 50 to 100 people.
 1. Meeting space should have a projector/screen + appropriate AV equipment for presenters to deliver their talks.
 1. Preferably, the venue sponsor will also provide food/drink at the meetup, though if this is not possible we can work with you to find a separate food sponsor. *See food sponsorship info below*
 1. Decent parking situation. Will parking validation be provided, or is there ample street/metered parking nearby?  Are you near any Metro stops?
